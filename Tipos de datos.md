@@ -1,3 +1,3 @@
-Igual que muchos lenguajes comparten los tipos de datos convencionales, pero con leves diferencia ya que es low level
 
-Realmente hay 2 tipos como tal. [[Escalares]] y [[Compuestos]]
+
+En Rust, los tipos de datos se dividen en dos categorías principales [[Escalares]] y [[Compuestos]].

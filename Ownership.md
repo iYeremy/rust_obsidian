@@ -18,4 +18,6 @@ fn main(){
 	// continua el codigo sin volver a utilizar a
 }
 ```
-Aca el stack esta vacio, al crear "a" en la pila se agrega esa variable, cuando hacemos el print se usa esta variable de la pila, despues se elimina completamente ya que Rust al momento de la copilacion detecto que no se volvio a usar y asi ahorro memoria
+Aca el stack esta vacio, al crear "a" como [[&str]] en la pila se agrega esa variable, cuando hacemos el print se usa esta variable de la pila, despues se elimina completamente ya que Rust al momento de la copilacion detecto que no se volvio a usar y asi ahorro memoria
+
+**En Rust, la interacción con las variables puede desencadenar dos comportamientos principales que rigen la propiedad: [[Move]] y [[Copy]]**

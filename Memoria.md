@@ -7,5 +7,9 @@ Otra estrategia es la que usan C y C++ donde dejan al programador la responsabil
 
 Donde se ve la gestion de memoria? En gran escala se encuentra en 2 regiones de la memoria RAM [[Stack y Heap]] 
 
-[[Borrowing]]
-[[Lifetimes]]
+**En general**
+[[Ownership]] responde: ¿Quién es el dueño?
+
+[[Borrowing]] responde: ¿Quién puede usar el dato?
+
+[[Lifetimes]] responde: ¿Durante cuánto tiempo es válido ese préstamo?
