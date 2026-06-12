@@ -1,0 +1,2 @@
+Es lenguaje de programación compilado y multiparadigma, enfocado en el alto rendimiento, la seguridad de la [[Memoria]] y la concurrencia. Logra la velocidad de lenguajes como C o C++ sin utilizar un recolector de basura, gracias a su estricto sistema de "propiedad" (_ownership_)
+Un ejemplo de seguridad es que las [[Variables]] hay que asignar si son o no inmutables para no modificar algo por error en tiempo de ejecucion.
