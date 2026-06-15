@@ -8,4 +8,4 @@ Este, contrario de `&str`, se puede colocar mutable
 let mut papu2: String::from("Hola Luna");
 ```
 
-Cuando se agrega que `papu2` sea mutable tenemos que recordar que las regiones[[Stack y Heap] ] se diferencian en conocer si el size de esa estructura es dinamica, en este caso como el String puede cambiar ya que es **mutable** entonces este mismo se encontrara en el Heap
+Cuando se agrega que `papu2` sea mutable tenemos que recordar que las regiones [[Stack y Heap]] se diferencian en conocer si el size de esa estructura es dinamica, en este caso como el String puede cambiar ya que es **mutable** entonces este mismo se encontrara en el Heap

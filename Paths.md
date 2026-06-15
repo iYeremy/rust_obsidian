@@ -1,0 +1,1 @@
+Son en general los archivos, el nombre del archivo junto con el contenido dentro

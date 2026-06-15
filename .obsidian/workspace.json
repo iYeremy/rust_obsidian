@@ -4,56 +4,152 @@
     "type": "split",
     "children": [
       {
-        "id": "76e8ccedc95b431f",
+        "id": "c4bc6d680bd55eec",
         "type": "tabs",
         "children": [
           {
-            "id": "9827a05513dac91e",
+            "id": "2deed3df6c35db05",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Copy.md",
+                "file": "Struct.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Copy"
+              "title": "Struct"
             }
           },
           {
-            "id": "5cb3dcf9ba587371",
+            "id": "e02389caed176887",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lifetimes.md",
+                "file": "Struct Tupla.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lifetimes"
+              "title": "Struct Tupla"
+            }
+          },
+          {
+            "id": "aa83254b5934cdb6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Struct.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Struct"
+            }
+          },
+          {
+            "id": "70e6273c9cf3be6e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Enumeraciones.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Enumeraciones"
+            }
+          },
+          {
+            "id": "2178358133479168",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Enumeraciones.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Enumeraciones"
+            }
+          },
+          {
+            "id": "405fe198a1af1cab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Maquina de Estados.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Maquina de Estados"
+            }
+          },
+          {
+            "id": "9a59a34800126573",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Result.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Result"
+            }
+          },
+          {
+            "id": "945af29ffe7c63cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cargo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cargo"
+            }
+          },
+          {
+            "id": "1a295ba15645354c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Libreria.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Libreria"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 8
       },
       {
-        "id": "b1b2956a55266ec1",
+        "id": "49fedd2eb90b1c46",
         "type": "tabs",
         "children": [
           {
-            "id": "e3ba92e315e5166c",
+            "id": "de037aa12a09ebd7",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Borrowing.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Borrowing"
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
             }
           }
         ]
@@ -219,37 +315,38 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "5cb3dcf9ba587371",
+  "active": "1a295ba15645354c",
   "lastOpenFiles": [
-    "Borrowing.md",
-    "Lifetimes.md",
-    "Memoria.md",
-    "Ownership en funciones.md",
-    "Copy.md",
-    "Ownership.md",
+    "Tipos de datos.md",
+    "Custom Lifetime.md",
+    "Paths.md",
+    "Libreria.md",
+    "Cargo.md",
+    "Pasted image 20260615023608.png",
+    "Modularidad.md",
+    "Packages.md",
+    "Creates.md",
+    "Module & Use.md",
+    "Sin título.base",
+    "Excalidraw/Drawing 2026-06-15 02.26.04.excalidraw.md",
+    "Result.md",
+    "Enumeraciones.md",
+    "Option.md",
+    "Match.md",
+    "Polimorfismo.md",
+    "Maquina de Estados.md",
+    "Sin título 1.md",
+    "Input y Output.md",
+    "Shadowing.md",
+    "Struct.md",
+    "Struct Tupla.md",
+    "Implementaciones.md",
+    "Métodos.md",
+    "Funciones Asociadas.md",
     "Move.md",
-    "Excalidraw/Drawing 2026-06-12 17.24.28.excalidraw.md",
-    "Excalidraw/Drawing 2026-06-12 17.11.37.excalidraw.md",
+    "String.md",
     "Excalidraw/Drawing 2026-06-12 17.24.28.excalidraw.png",
     "Excalidraw/Drawing 2026-06-12 17.11.37.excalidraw.png",
-    "String.md",
-    "&str.md",
-    "Array.md",
-    "bool.md",
-    "Casting.md",
-    "char.md",
-    "Compuestos.md",
-    "Escalares.md",
-    "f64.md",
-    "Funciones.md",
-    "i32.md",
-    "Print.md",
-    "Rust.md",
-    "Shadowing.md",
-    "Stack y Heap.md",
-    "Tipos de datos.md",
-    "Struct.md",
-    "Sin título.base",
     "img/Drawing 2026-06-12 15.28.59.excalidraw.png",
     "Excalidraw",
     "img/Pasted image 20260612151732.png",
