@@ -1,1 +1,0 @@
-Nos permiten gestionar nuestros [[Paths]] de manera sencilla

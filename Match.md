@@ -11,7 +11,7 @@ Entonces necesitamos una estructura de control, match hace eso
 Es una estructura de control que permite analizar un valor y ejecutar código según su forma o contenido.
 ```rust
 match valor {
-    patron1 => ...
+    patron1 => println!("caso 1"),
     patron2 => ...
     _ => ... //<- "_" permite que los estados no incluidos pasen aca
 }
